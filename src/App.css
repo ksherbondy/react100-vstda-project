@@ -1,1 +1,93 @@
-/* Add your custom css here */
+/* 1. GLOBAL & BACKGROUND */
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100%;
+    margin: 0;
+    background: linear-gradient(to right, #5c78cc, #a3e3e6);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+hgroup {
+    color: white;
+    margin-bottom: 2rem;
+}
+
+hgroup hr {
+    background-color: white;
+    height: 3px;
+    border: none;
+    opacity: 1;
+}
+
+/* 2. CARD STRUCTURES (The Mockup Look) */
+.card {
+    border: none;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+.card-header {
+    background-color: #f7f7f7 !important;
+    border-bottom: 1px solid #e3e3e3 !important;
+    font-weight: bold;
+    padding: 12px 20px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* 3. PRIORITY COLOR LOGIC */
+/* These classes match the keys in your TodoItem.jsx priorityClasses object */
+.priority-high {
+    border-left: 8px solid #d9534f !important; /* Bold Red Bar */
+}
+
+.priority-medium {
+    border-left: 8px solid #f0ad4e !important; /* Bold Yellow Bar */
+}
+
+.priority-low {
+    border-left: 8px solid #5cb85c !important; /* Bold Green Bar */
+}
+
+/* Background overrides to make the items pop */
+.list-group-item-danger { background-color: #f8d7da !important; }
+.list-group-item-warning { background-color: #fff3cd !important; }
+.list-group-item-success { background-color: #d4edda !important; }
+
+/* 4. BUTTONS & UI ELEMENTS */
+.btn-block {
+    background-color: #5cb85c;
+    width: 100%;
+    border: none;
+    border-radius: 0 0 4px 4px; /* Matches card bottom */
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn-block:hover {
+    background-color: #4cae4c;
+    color: white;
+}
+
+.list-group-item {
+    padding: 15px 20px;
+    transition: opacity 0.3s ease;
+}
+
+/* SVG Icon alignment */
+.btn-link svg {
+    vertical-align: middle;
+}
+.gradient {
+    background: linear-gradient(to right, #aed3ee, #cee8f6);
+}

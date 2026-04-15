@@ -6,8 +6,11 @@ export default defineConfig({
   plugins: [react()],
   test: {
     environment: 'jsdom',
+    environmentOptions: {
+      url: 'http://localhost',
+    },
     globals: true,
     setupFiles: './tests/setup.js',
-    files: './tests/**/*.test.jsx',
+    //files: './tests/**/*.test.jsx',
   },
 })
